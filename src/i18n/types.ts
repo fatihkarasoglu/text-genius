@@ -1,0 +1,63 @@
+export interface Dictionary {
+  appName: string;
+  pageTitle: string;
+  studioSubtitle: string;
+  tagline: string;
+  languageLabel: string;
+  turkishLabel: string;
+  englishLabel: string;
+  themeToDark: string;
+  themeToLight: string;
+  githubLabel: string;
+  editorLabel: string;
+  editorToolbarLabel: string;
+  editorPlaceholder: string;
+  undo: string;
+  loadSample: string;
+  clearText: string;
+  copyText: string;
+  copied: string;
+  statsRegionLabel: string;
+  minutesShort: string;
+  secondsShort: string;
+  withoutSpacesShort: string;
+  charsUnit: string;
+  uniqueSuffix: string;
+  metrics: {
+    words: string;
+    charactersWithSpaces: string;
+    charactersWithoutSpaces: string;
+    sentences: string;
+    paragraphs: string;
+    pronouns: string;
+    longestWord: string;
+    readingTime: string;
+    speakingTime: string;
+    uniqueWords: string;
+    lexicalDiversity: string;
+    topWords: string;
+  };
+  transforms: {
+    title: string;
+    normalizeWhitespace: string;
+    uppercase: string;
+    lowercase: string;
+    titleCase: string;
+  };
+  export: {
+    title: string;
+    copySummary: string;
+    summaryCopied: string;
+    downloadJson: string;
+    jsonDownloaded: string;
+    downloadCsv: string;
+    csvDownloaded: string;
+  };
+  emptyTopWords: string;
+  emptyLongestWord: string;
+  footerPrefix: string;
+  footerAuthor: string;
+  footerSuffix: string;
+  privacyNote: string;
+  sampleText: string;
+}

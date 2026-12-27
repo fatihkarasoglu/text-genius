@@ -8,8 +8,11 @@
 # testing
 /coverage
 
+.cursor/*
+
 # production
 /build
+/dist
 
 # misc
 .DS_Store
